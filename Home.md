@@ -1,1 +1,5 @@
-Welcome to the AboveBar wiki!
+* [Audio](Audio)
+* [Lighting](Lighting)
+* [Visuals](Visuals)
+* [Other tech](Other)
+* [Older troubleshooting](OldMaterials)
